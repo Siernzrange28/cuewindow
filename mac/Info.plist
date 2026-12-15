@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>CueWindow</string>
+    <key>CFBundleExecutable</key>
+    <string>CueWindow</string>
+    <key>CFBundleIdentifier</key>
+    <string>org.cuewindow.CueWindow</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>CueWindow</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0-alpha</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>CueWindow uses the microphone only when you opt in to local on-device voice commands, and stops recording immediately when you click Stop or close the app.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>CueWindow uses Apple on-device speech recognition only when you opt in to voice commands. Audio and transcripts stay on your Mac.</string>
+    <key>NSAccessibilityUsageDescription</key>
+    <string>CueWindow reads visible pressable control labels from the single window you select and performs a single AXPress only after your separate physical confirmation.</string>
+</dict>
+</plist>

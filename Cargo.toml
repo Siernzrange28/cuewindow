@@ -1,0 +1,18 @@
+[package]
+name = "cuewindow-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Portable zero-dependency Rust core for CueWindow: accessibility control matching, interruptible command parsing, and safe press confirmation gating."
+
+[lib]
+name = "cuewindow_core"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = false

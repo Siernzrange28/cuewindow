@@ -1,0 +1,12 @@
+/target/
+/build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+.build/
+*.app/
+*.dSYM/
+*.log
+.env
+.env.*
